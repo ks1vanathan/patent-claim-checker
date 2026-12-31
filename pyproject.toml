@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "patent-claim-checker"
+version = "0.1.0"
+description = "Command line tool that checks draft UK and European patent claims for common errors."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Kajan Sivanathan" }]
+keywords = ["patents", "patent-claims", "linter", "epo", "legal-tech"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+patent-claim-checker = "patent_claim_checker.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ks1vanathan/patent-claim-checker"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/patent_claim_checker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

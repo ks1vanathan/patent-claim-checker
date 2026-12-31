@@ -1,0 +1,12 @@
+1. A process for producing cumene, comprising:
+feeding benzene and propylene to a reactor containing a packed bed of a zeolite catalyst;
+reacting the benzene with the propylene in the packed bed to form a product stream; and
+separating cumene from the product stream in a first distillation column.
+
+2. The process of claim 1, wherein the temperature of the reactor is from 150 to 250 °C.
+
+3. The process of claim 1 or claim 2, wherein unreacted benzene is recovered from the
+product stream and recycled to the reactor.
+
+4. The process of any preceding claim, wherein the zeolite catalyst has a pore size of at
+least 0.6 nm and the first distillation column operates at the top at atmospheric pressure.

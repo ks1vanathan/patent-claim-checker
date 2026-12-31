@@ -1,0 +1,9 @@
+1. A pump comprising a housing (1), an impeller (2) mounted in the housing, and
+a motor (3) arranged to drive the impeller, wherein the shaft (4) extends through
+the housing.
+
+2. A pump according to claim 1, further comprising a pressure relief valve.
+
+3. A pump according to claim 1 or 2, wherein the valve is a ball valve.
+
+4. A pump according to claim 6, wherein the motor is an electric motor.
